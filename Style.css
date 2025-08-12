@@ -1,0 +1,308 @@
+/* Base styles */
+
+header{
+    background-color: #fdca40;
+    color: #140808;
+    padding: 20px 30px;
+    text-align: end; 
+
+}
+
+nav {
+    background-color: #fdca40;
+    
+    margin-right: 10%;
+}
+ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    
+}
+
+li {
+    display: block;
+    text-align: center;
+}
+
+
+.menu,
+.menu-panaderia {
+    position: relative;
+}
+
+.menu > ul.menu-cafeteria,
+.menu-panaderia > ul.menu-panaderia-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+
+    background: #fdca40;
+    padding: 2%;
+    min-width: 150px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    z-index: 100;
+}
+
+.menu:hover > ul.menu-cafeteria,
+.menu:focus-within > ul.menu-cafeteria,
+.menu-panaderia:hover > ul.menu-panaderia-content,
+.menu-panaderia:focus-within > ul.menu-panaderia-content {
+    display: block;
+}
+
+.menu > ul.menu-cafeteria li,
+.menu-panaderia > ul.menu-panaderia-content li {
+   
+    padding: 8px 0px;
+    white-space: nowrap;
+}
+
+.menu > ul.menu-cafeteria li:hover,
+.menu-panaderia > ul.menu-panaderia-content li:hover {
+    background: #ffe484;
+}
+
+
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+}
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.mensajeDeBienvenida {
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-left: 40px;
+    margin-right: 40px;
+    text-align: center;
+    font-size: 1.2em;
+}
+
+.caja1{
+    background-color: #ba1c1c;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-left: 40px;
+    margin-right: 40px;
+    
+}
+.cajas > *{
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-left: 40px;
+    margin-right: 40px;
+    width: 33%;
+}
+.cajas{
+    display: flex;
+    
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#tituloPanDulce{
+    
+    color: #140808;
+    padding: 20px;
+    text-align: center;
+    font-size: 2em;
+    margin-top: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+#tituloDeIngredientes{
+    
+    color: #140808;
+    padding: 20px;
+    text-align: center;
+    font-size: 2em;
+    margin-top: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+
+
+
+#tituloPanSalado{
+    
+    color: #140808;
+    padding: 20px;
+    text-align: center;
+    font-size: 2em;
+    margin-top: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+#tituloRellenos{
+    
+    color: #140808;
+    padding: 20px;
+    text-align: center;
+    font-size: 2em;
+    margin-top: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+#tituloDePasteles{
+    
+    color: #140808;
+    padding: 20px;
+    text-align: center;
+    font-size: 2em;
+    margin-top: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+#tituloDeGalletas{
+    
+    color: #140808;
+    padding: 20px;
+    text-align: center;
+    font-size: 2em;
+    margin-top: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+#tituloDePreparados{
+    
+    color: #140808;
+    padding: 20px;
+    text-align: center;
+    font-size: 2em;
+    margin-top: 20px;
+    margin-left: 10%;
+    margin-right: 10%;  
+
+}
+
+#tablaIngredientes{
+    
+    border-collapse: separate;
+    width: 80%;
+    margin-bottom: 30px;
+    margin-top: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+    border-spacing: 5px 5px;
+
+}
+
+#btnImprimirIngredientes {
+    margin-left: 40%;
+    margin-bottom: 20px;
+    width: 15%;
+    background-color: #fdca40;
+    color: #140808;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+
+#tablaPanDulce{
+    
+    border-collapse: separate;
+    width: 80%;
+    margin-bottom: 30px;
+    margin-top: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+    border-spacing: 5px 5px;
+
+}
+
+#tablaPanSalado{
+    
+    border-collapse: separate;
+    width: 80%;
+    margin-top: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+    border-spacing: 5px 5px;
+    margin-bottom: 30px;
+
+}
+#tablaRellenos{
+    
+    border-collapse: separate;
+    width: 80%;
+    margin-top: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+    border-spacing: 5px 5px;
+    margin-bottom: 30px;
+
+}
+
+#tablaMasas{
+
+    border-collapse: separate;
+    width: 80%;
+    margin-top: 20px;
+    margin-left: 10%;
+    margin-right: 10%;
+    border-spacing: 5px 5px;
+    margin-bottom: 30px;
+
+}
+
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+    
+}
+
+footer {
+    background-color: #31393c;
+    color: #ffffff;
+    padding: 10px;
+    text-align: center;
+}

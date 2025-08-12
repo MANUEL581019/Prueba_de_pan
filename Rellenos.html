@@ -1,0 +1,90 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rellenos</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+<header> <div class="header">
+        
+    <h1></h1>
+    <nav>
+        <ul>
+            <li class="inicio">
+                <a href="index.html">Inicio</a>
+            </li>
+            <li class="menu">
+                <a href="#">Cafetería </a>
+                <ul class="menu-cafeteria">
+                    
+                    <li><a href="Galletas.html">Galletas</a></li>
+                    <li><a href="Pasteles.html">Pasteles</a></li>
+                    <li><a href="Preparados.html">Preparados</a></li>
+                  
+                </ul>
+            </li>
+            <li class="menu-panaderia">
+                    <a href="#">Panadería</a>
+                    <ul class="menu-panaderia-content">
+                        <li><a href="Ingredientes.html">Ingredientes</a></li>
+                        <li><a href="Rellenos.html">Rellenos</a></li>
+                        <li><a href="PanSalado.html">Pan salado</a></li>
+                        <li><a href="PanDulce.html">Pan dulce</a></li>
+                        <li><a href="Masas.html">Masas</a></li>
+                    </ul>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+
+<h2 id="tituloRellenos">Tabla de Rellenos</h2>
+    <table id="tablaRellenos">
+        <thead>
+            <tr>
+                <th>Nombre del Relleno</th>
+                <th>Precio por gramo</th>
+                <th>Recetas</th>
+
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+
+    <script type="module">
+    import { rellenos } from './Rellenos.js';
+    
+    document.addEventListener('DOMContentLoaded', function() {
+        if (typeof rellenos !== 'undefined' && Array.isArray(rellenos)) {
+            const tbody = document.querySelector('#tablaRellenos tbody');
+            rellenos.forEach(function(item) {
+                const tr = document.createElement('tr');
+                const ingredientes = item.ingredientesDeRelleno
+                .map(ing => `${ing.nombre} (${ing.cantidad}${ing.unidad})`)
+                .join(', ');
+tr.innerHTML = `
+    <td>${item.nombreRelleno}</td>
+    <td>${item.precioPorGramo}</td>
+    <td>${ingredientes}</td>
+`;
+tbody.appendChild(tr);
+        });
+    } else {
+        console.error('rellenos array is not defined or not an array.');
+    }
+});
+    </script>
+ 
+    <script src="Rellenos.js"></script>
+<footer>
+    <div class="footer">
+        <p>Derechos reservados &copy; 2025</p>
+        <p>Contacto:</p>
+    </div>
+</footer>
+</body>
+
+</html>
